@@ -44,7 +44,7 @@ erDiagram
 
 Why it suits a distributed database:
 
-- **UUID primary keys** instead of sequential integers. Random keys spread writes over the whole key space, so no single range (and no single node) becomes a write hotspot.
+- **UUID primary keys** instead of sequential integers, so new rows do not all land at the end of the key space. A small table still fits in one range with one leaseholder, so `db/split.sql` splits the tables by hand and scatters the ranges over the nodes.
 - **Constraints in the database** (`balance >= 0`, `amount > 0`, foreign keys). They hold no matter which node receives the query.
 - **The transfer id is supplied by the client**, which makes the write idempotent.
 
@@ -64,6 +64,7 @@ Requirements: Docker Desktop and Python 3.10+.
 docker compose up -d                 # 3 CockroachDB nodes + HAProxy
 pip install -r app/requirements.txt
 python app/init_db.py                # tables + sample data
+docker compose exec -T roach1 ./cockroach sql --insecure < db/split.sql   # spread ranges over the nodes
 python app/api.py                    # API on http://localhost:8000
 ```
 
@@ -96,8 +97,10 @@ python loadtest/load_test.py --workers 16 --duration 60  # load test, shows tran
 Node failure test: start the load test, then in a third terminal:
 
 ```bash
-docker compose stop roach2      # kill a node while the app is running
+docker compose kill roach2      # kill a node while the app is running
 docker compose start roach2     # bring it back
 ```
 
 The load test keeps running, the stopped node disappears from the per-node line, and the final checks still pass (total balance unchanged, no duplicated transfers).
+
+Measured results are in `docs/REPORT.pdf` and `docs/results/`.
