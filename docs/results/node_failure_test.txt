@@ -1,0 +1,86 @@
+10 accounts, total balance before: 10000.00
+[    2s] ok=34 insufficient=0 failed=0 | per node in last 2s: {1: 14, 2: 6, 3: 14}
+[    4s] ok=94 insufficient=0 failed=0 | per node in last 2s: {1: 25, 2: 17, 3: 18}
+[    6s] ok=148 insufficient=0 failed=0 | per node in last 2s: {1: 19, 2: 22, 3: 13}
+[    8s] ok=199 insufficient=0 failed=0 | per node in last 2s: {1: 17, 2: 19, 3: 15}
+[   10s] ok=242 insufficient=0 failed=0 | per node in last 2s: {1: 19, 2: 11, 3: 13}
+[   12s] ok=286 insufficient=0 failed=0 | per node in last 2s: {1: 23, 2: 12, 3: 9}
+[   14s] ok=344 insufficient=0 failed=0 | per node in last 2s: {1: 26, 2: 20, 3: 12}
+[   16s] ok=391 insufficient=0 failed=0 | per node in last 2s: {1: 17, 2: 16, 3: 14}
+[   18s] ok=437 insufficient=0 failed=0 | per node in last 2s: {1: 20, 2: 13, 3: 13}
+[   20s] ok=477 insufficient=0 failed=0 | per node in last 2s: {1: 17, 2: 14, 3: 9}
+[   22s] ok=525 insufficient=0 failed=0 | per node in last 2s: {1: 27, 2: 21}
+[   24s] ok=565 insufficient=0 failed=0 | per node in last 2s: {1: 25, 2: 15}
+[   26s] ok=565 insufficient=0 failed=0 | per node in last 2s: {}
+[   28s] ok=589 insufficient=0 failed=0 | per node in last 2s: {1: 7, 2: 17}
+[   30s] ok=654 insufficient=0 failed=0 | per node in last 2s: {1: 26, 2: 39}
+[   32s] ok=731 insufficient=0 failed=0 | per node in last 2s: {1: 24, 2: 53}
+[   34s] ok=794 insufficient=0 failed=0 | per node in last 2s: {1: 21, 2: 42}
+[   36s] ok=857 insufficient=0 failed=0 | per node in last 2s: {1: 23, 2: 40}
+[   38s] ok=915 insufficient=0 failed=0 | per node in last 2s: {1: 27, 2: 31}
+[   40s] ok=983 insufficient=0 failed=0 | per node in last 2s: {1: 26, 2: 42}
+[   42s] ok=1053 insufficient=0 failed=0 | per node in last 2s: {1: 20, 2: 50}
+[   44s] ok=1111 insufficient=0 failed=0 | per node in last 2s: {1: 22, 2: 36}
+[   46s] ok=1181 insufficient=0 failed=0 | per node in last 2s: {1: 29, 2: 41}
+[   48s] ok=1234 insufficient=0 failed=0 | per node in last 2s: {1: 22, 2: 31}
+[   50s] ok=1300 insufficient=0 failed=0 | per node in last 2s: {1: 28, 2: 38}
+[   52s] ok=1379 insufficient=1 failed=0 | per node in last 2s: {1: 23, 2: 56}
+[   54s] ok=1441 insufficient=6 failed=0 | per node in last 2s: {1: 22, 2: 40}
+[   56s] ok=1500 insufficient=6 failed=0 | per node in last 2s: {1: 20, 2: 39}
+[   58s] ok=1557 insufficient=6 failed=0 | per node in last 2s: {1: 24, 2: 33}
+[   60s] ok=1624 insufficient=8 failed=0 | per node in last 2s: {1: 27, 2: 40}
+[   62s] ok=1686 insufficient=11 failed=0 | per node in last 2s: {1: 27, 2: 35}
+[   64s] ok=1739 insufficient=13 failed=0 | per node in last 2s: {1: 24, 2: 29}
+[   66s] ok=1801 insufficient=13 failed=0 | per node in last 2s: {1: 31, 2: 31}
+[   68s] ok=1846 insufficient=13 failed=0 | per node in last 2s: {1: 20, 2: 25}
+[   70s] ok=1901 insufficient=13 failed=0 | per node in last 2s: {1: 31, 2: 24}
+[   72s] ok=1955 insufficient=13 failed=0 | per node in last 2s: {1: 26, 2: 28}
+[   74s] ok=2012 insufficient=13 failed=0 | per node in last 2s: {1: 33, 2: 24}
+[   76s] ok=2072 insufficient=13 failed=0 | per node in last 2s: {1: 34, 2: 26}
+[   78s] ok=2118 insufficient=13 failed=0 | per node in last 2s: {1: 27, 2: 19}
+[   80s] ok=2172 insufficient=13 failed=0 | per node in last 2s: {1: 29, 2: 25}
+[   82s] ok=2211 insufficient=17 failed=0 | per node in last 2s: {1: 23, 2: 16}
+[   84s] ok=2235 insufficient=18 failed=0 | per node in last 2s: {1: 16, 2: 8}
+[   86s] ok=2256 insufficient=18 failed=0 | per node in last 2s: {1: 14, 2: 7}
+[   88s] ok=2261 insufficient=18 failed=0 | per node in last 2s: {1: 5}
+[   90s] ok=2270 insufficient=18 failed=0 | per node in last 2s: {1: 5, 2: 4}
+[   92s] ok=2305 insufficient=18 failed=0 | per node in last 2s: {1: 17, 2: 18}
+[   94s] ok=2344 insufficient=18 failed=0 | per node in last 2s: {1: 21, 2: 18}
+[   96s] ok=2387 insufficient=18 failed=0 | per node in last 2s: {1: 21, 2: 22}
+[   98s] ok=2433 insufficient=18 failed=0 | per node in last 2s: {1: 23, 2: 23}
+[  100s] ok=2466 insufficient=18 failed=0 | per node in last 2s: {1: 18, 2: 15}
+[  102s] ok=2513 insufficient=18 failed=0 | per node in last 2s: {1: 27, 2: 20}
+[  104s] ok=2558 insufficient=18 failed=0 | per node in last 2s: {1: 29, 2: 16}
+[  106s] ok=2603 insufficient=18 failed=0 | per node in last 2s: {1: 20, 2: 25}
+[  108s] ok=2654 insufficient=18 failed=0 | per node in last 2s: {1: 32, 2: 19}
+[  110s] ok=2689 insufficient=18 failed=0 | per node in last 2s: {1: 17, 2: 18}
+[  112s] ok=2736 insufficient=20 failed=0 | per node in last 2s: {1: 24, 2: 23}
+[  114s] ok=2783 insufficient=23 failed=0 | per node in last 2s: {1: 25, 2: 19, 3: 3}
+[  116s] ok=2822 insufficient=23 failed=0 | per node in last 2s: {1: 20, 2: 15, 3: 4}
+[  118s] ok=2857 insufficient=23 failed=0 | per node in last 2s: {1: 19, 2: 15, 3: 1}
+[  120s] ok=2896 insufficient=23 failed=0 | per node in last 2s: {1: 18, 2: 14, 3: 7}
+[  122s] ok=2936 insufficient=23 failed=0 | per node in last 2s: {1: 17, 2: 14, 3: 9}
+[  124s] ok=2975 insufficient=23 failed=0 | per node in last 2s: {1: 16, 2: 12, 3: 11}
+[  126s] ok=3011 insufficient=26 failed=0 | per node in last 2s: {1: 12, 2: 17, 3: 7}
+[  128s] ok=3047 insufficient=26 failed=0 | per node in last 2s: {1: 15, 2: 11, 3: 10}
+[  130s] ok=3088 insufficient=26 failed=0 | per node in last 2s: {1: 9, 2: 20, 3: 12}
+
+================ RESULTS ================
+workers: 16, duration: 133.2s
+requests: 3127  (23.5 per second)
+  ok                   3101
+  insufficient         26
+  rejected             0
+  failed               0
+  duplicates_replayed  308
+  duplicates_wrong     0
+latency ms: p50=225 p95=3015 p99=7155
+transfers per node:
+  node 1: 1390  (44.8%)
+  node 2: 1515  (48.9%)
+  node 3: 196  (6.3%)
+
+================ CHECKS =================
+total balance before=10000.00 after=10000.00  ->  PASS
+transfers in database=3101 successful requests=3101  ->  PASS
+duplicates not replayed=0  ->  PASS

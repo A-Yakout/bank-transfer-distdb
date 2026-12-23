@@ -1,0 +1,3 @@
+requested=300 created=300 unique ids=300 new rows in database=300
+inserts per node: {1: 91, 2: 99, 3: 110}
+RESULT: PASS

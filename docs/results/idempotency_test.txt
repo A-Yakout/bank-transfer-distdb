@@ -1,0 +1,5 @@
+sent 20 copies of one transfer of 10.00
+answers: {200: 19, 201: 1}   (201 = executed, 200 = replayed)
+source balance: 2858.42 -> 2848.42
+target balance: 1438.99 -> 1448.99
+RESULT: PASS

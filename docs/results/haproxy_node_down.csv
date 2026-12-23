@@ -1,0 +1,7 @@
+# pxname,svname,scur,stot,status
+cockroach_sql,FRONTEND,35,350,OPEN
+cockroach_nodes,roach1,15,126,UP
+cockroach_nodes,roach2,5,115,MAINT (resolution)
+cockroach_nodes,roach3,15,127,UP
+cockroach_nodes,BACKEND,35,350,UP
+stats,FRONTEND,10,68,OPEN

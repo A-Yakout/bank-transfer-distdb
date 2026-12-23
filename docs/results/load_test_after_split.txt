@@ -1,0 +1,51 @@
+10 accounts, total balance before: 10000.00
+[    2s] ok=9 insufficient=1 failed=0 | per node in last 2s: {1: 3, 2: 3, 3: 3}
+[    4s] ok=42 insufficient=1 failed=0 | per node in last 2s: {1: 7, 2: 15, 3: 11}
+[    6s] ok=94 insufficient=1 failed=0 | per node in last 2s: {1: 17, 2: 20, 3: 15}
+[    8s] ok=136 insufficient=1 failed=0 | per node in last 2s: {1: 19, 2: 12, 3: 11}
+[   10s] ok=190 insufficient=1 failed=0 | per node in last 2s: {1: 26, 2: 10, 3: 18}
+[   12s] ok=223 insufficient=1 failed=0 | per node in last 2s: {1: 10, 2: 12, 3: 11}
+[   14s] ok=263 insufficient=1 failed=0 | per node in last 2s: {1: 13, 2: 14, 3: 13}
+[   16s] ok=319 insufficient=1 failed=0 | per node in last 2s: {1: 28, 2: 15, 3: 13}
+[   18s] ok=367 insufficient=1 failed=0 | per node in last 2s: {1: 14, 2: 16, 3: 18}
+[   20s] ok=408 insufficient=1 failed=0 | per node in last 2s: {1: 19, 2: 10, 3: 12}
+[   22s] ok=456 insufficient=1 failed=0 | per node in last 2s: {1: 19, 2: 14, 3: 15}
+[   24s] ok=504 insufficient=1 failed=0 | per node in last 2s: {1: 19, 2: 15, 3: 14}
+[   26s] ok=558 insufficient=1 failed=0 | per node in last 2s: {1: 16, 2: 18, 3: 20}
+[   28s] ok=601 insufficient=1 failed=0 | per node in last 2s: {1: 14, 2: 17, 3: 12}
+[   30s] ok=653 insufficient=1 failed=0 | per node in last 2s: {1: 22, 2: 14, 3: 16}
+[   32s] ok=693 insufficient=1 failed=0 | per node in last 2s: {1: 14, 2: 18, 3: 8}
+[   34s] ok=732 insufficient=1 failed=0 | per node in last 2s: {1: 18, 2: 10, 3: 11}
+[   36s] ok=775 insufficient=1 failed=0 | per node in last 2s: {1: 12, 2: 17, 3: 14}
+[   38s] ok=817 insufficient=1 failed=0 | per node in last 2s: {1: 14, 2: 17, 3: 11}
+[   40s] ok=861 insufficient=1 failed=0 | per node in last 2s: {1: 17, 2: 12, 3: 15}
+[   42s] ok=901 insufficient=1 failed=0 | per node in last 2s: {1: 16, 2: 10, 3: 14}
+[   44s] ok=953 insufficient=1 failed=0 | per node in last 2s: {1: 20, 2: 15, 3: 17}
+[   46s] ok=992 insufficient=1 failed=0 | per node in last 2s: {1: 10, 2: 12, 3: 17}
+[   48s] ok=1033 insufficient=1 failed=0 | per node in last 2s: {1: 16, 2: 14, 3: 11}
+[   50s] ok=1073 insufficient=1 failed=0 | per node in last 2s: {1: 15, 2: 16, 3: 9}
+[   52s] ok=1100 insufficient=1 failed=0 | per node in last 2s: {1: 8, 2: 9, 3: 10}
+[   54s] ok=1125 insufficient=1 failed=0 | per node in last 2s: {1: 6, 2: 9, 3: 10}
+[   56s] ok=1170 insufficient=1 failed=0 | per node in last 2s: {1: 15, 2: 16, 3: 14}
+[   58s] ok=1199 insufficient=1 failed=0 | per node in last 2s: {1: 10, 2: 10, 3: 9}
+[   60s] ok=1207 insufficient=1 failed=0 | per node in last 2s: {2: 6, 3: 2}
+
+================ RESULTS ================
+workers: 16, duration: 62.0s
+requests: 1221  (19.7 per second)
+  ok                   1220
+  insufficient         1
+  rejected             0
+  failed               0
+  duplicates_replayed  125
+  duplicates_wrong     0
+latency ms: p50=282 p95=3994 p99=6699
+transfers per node:
+  node 1: 439  (36.0%)
+  node 2: 403  (33.0%)
+  node 3: 378  (31.0%)
+
+================ CHECKS =================
+total balance before=10000.00 after=10000.00  ->  PASS
+transfers in database=1220 successful requests=1220  ->  PASS
+duplicates not replayed=0  ->  PASS
